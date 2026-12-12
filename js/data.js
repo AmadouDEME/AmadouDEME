@@ -137,7 +137,7 @@ polyvalence au service d'une équipe dynamique.`,
       period: "Octobre 2025 – Décembre 2025",
       icon: "fas fa-laptop-code",
       desc: "Stage en développement web avec responsabilité d'équipe Front-End. Développement d'interfaces utilisateurs modernes et responsive, revues de code et coordination avec les équipes back-end.",
-      tech: ["React.js", "TailwindCSS", "Next.js", "Git", "GitLab"],
+      tech: ["React.js", "TailwindCSS", "Laravel", "Git & GitHub"],
     },
     {
       company: "CONSOSSE",
