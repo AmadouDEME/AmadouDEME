@@ -9,9 +9,9 @@ const PORTFOLIO_DATA = {
   personal: {
     name: "Amadou DEME",
     title: "Master 1 Big Data & Data Science | Développeur Full Stack",
-    tagline: "En recherche d'une opportunité en alternance",
+    tagline: "En recherche d'une opportunité en alternance/ stage",
     phone: "+216 50 371 287",
-    whatsapp: "+221 77 788 06 18",
+    whatsapp: "+216 50 371 287",
     email: "demea2682@gmail.com",
     location: "Sousse, Tunisie",
     github: "https://github.com/AmadouDEME",
@@ -19,7 +19,7 @@ const PORTFOLIO_DATA = {
     bio: `Actuellement étudiant en Master Big Data & Data Science et fort d'un parcours
 en développement Web & Mobile, je combine des compétences techniques solides et une
 passion pour la gestion de projet et l'analyse de données. Rigoureux et orienté solutions,
-je recherche activement une <strong>opportunité en alternance</strong> pour mettre ma
+je recherche activement une <strong>opportunité en alternance/ stage</strong> pour mettre ma
 polyvalence au service d'une équipe dynamique.`,
   },
 
