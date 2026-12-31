@@ -173,7 +173,7 @@ polyvalence au service d'une équipe dynamique.`,
   /* ---- Formations & Diplômes ---- */
   education: [
     {
-      degree: "Master 1 en Big Data & Data Science",
+      degree: "Master en Big Data & Data Science",
       school: "Horizon University de Sousse, Tunisie",
       year: "2026 – 2027",
       icon: "fas fa-database",
@@ -189,7 +189,7 @@ polyvalence au service d'une équipe dynamique.`,
       statusLabel: "Obtenue",
     },
     {
-      degree: "Certification – IBM Data Analytics with Excel and R",
+      degree: "Certificat – IBM Data Analytics with Excel and R",
       school: "Coursera (en ligne)",
       year: "Décembre 2026",
       icon: "fas fa-chart-line",
